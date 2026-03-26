@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <!-- Metadata elements go here -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div
+      style="
+        width: 100%;
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        gap: 10px;
+      "
+    >
+      <h1 style="background: #5eaec9">Kumon Landsdowne Time Sheet</h1>
+      <div>
+        Name: <input type="string" id="name1" style="field-sizing: fixed" />
+      </div>
+      <div>
+        Days Worked:
+        <select name="days worked" onchange="updateCategory(this)">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+          <option>6</option>
+          <option>7</option>
+          <option>8</option>
+          <option>9</option>
+        </select>
+      </div>
+
+      <div id="hourInputContainer">
+        <div style="margin-top: 5px">
+          Start Time
+          <input placeholder="0" id="startHour1" />:<input
+            placeholder="00"
+            id="startMin1"
+            style="margin-right: 10px"
+          />
+          End Time <input placeholder="0" id="endHour1" /> :
+          <input placeholder="00" id="endMin1" />
+        </div>
+      </div>
+
+      <button style="height: 50px; font-size: large" onclick="calculateSum()">
+        Calculate
+      </button>
+
+      <div id="result"></div>
+    </div>
+    <script src="calculate.js"></script>
+  </body>
+</html>

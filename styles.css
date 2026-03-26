@@ -1,0 +1,17 @@
+body {
+  margin: 50px auto;
+  max-width: 650px;
+}
+
+ol li {
+  margin-bottom: 15px;
+}
+
+input {
+  field-sizing: content;
+}
+
+ol {
+  padding-left: 0;
+  /* margin-left: 0; */
+}
